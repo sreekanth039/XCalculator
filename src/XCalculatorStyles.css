@@ -1,0 +1,25 @@
+.Container {
+  height: 400px;
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.buttonList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 30px;
+}
+
+.buttonList button {
+  margin: 4px;
+  height: 50px;
+  width: 50px;
+  border-radius: 5px;
+  font-size: 20px;
+}
+
+.display {
+  text-align: center;
+}
